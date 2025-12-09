@@ -142,7 +142,7 @@
 
 ## 주간 일정
 
-<img src="https://i.imgur.com/QhS8Uo1.jpeg" alt="Haping 주간일정 시간표" width=800>
+<img src="https://i.imgur.com/QhS8Uo1.jpeg" alt="Haping 주간일정 시간표" width=600>
 
 ---
 
