@@ -46,7 +46,7 @@
       <td align="center"><b>휴고</b></td>
       <td align="center"><b>피넛</b></td>
       <td align="center"><b>아리</b></td>
-      <td align="center"><b>민다</b></td>
+      <td align="center"><b><a href="https://github.com/mindaaaa">민다</a></b></td>
     </tr>
     <tr>
       <td align="center">
