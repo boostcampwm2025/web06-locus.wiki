@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4B5,50:FFCCCB,100:FFA5B3&width=1280&height=220&section=header&text=Haping%20Project&fontSize=64&fontColor=8B4A6B&animation=fadeIn&fontAlignY=40&desc=Team%20Haping&descColor=A0525D&descAlignY=70&descAlign=60">
+<img src="https://i.imgur.com/oLtLtnp.png" alt="해피 코딩" width=1280>
 </div>
 
 # Haping 프로젝트
