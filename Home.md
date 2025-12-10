@@ -90,7 +90,7 @@
       <td align="center"><b>휴고 한 줄 소개</b></td>
       <td align="center"><b>피넛 한 줄 소개</b></td>
       <td align="center"><b>아리 한 줄 소개</b></td>
-      <td align="center"><b>민다 한 줄 소개</b></td>
+      <td align="center"><b>개발을 개발새발 해요.</b></td>
     </tr>
   </tbody>
 </table>
