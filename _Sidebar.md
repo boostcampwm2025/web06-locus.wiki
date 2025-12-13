@@ -1,11 +1,11 @@
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">Home</a>
 </h1>
 
 <hr />
 
 <h1>
-<a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview"> 📍 Product Overview</h1>
+<a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">Product Overview</h1>
 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94">서비스 개요</a></li>
