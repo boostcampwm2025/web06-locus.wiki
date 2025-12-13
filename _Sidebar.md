@@ -5,6 +5,12 @@
 <hr />
 
 <h1>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Lucus-%EC%B2%A0%ED%95%99">Lucus 철학</a>
+</h1>
+
+<hr />
+
+<h1>
 <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">Product Overview</h1>
 
 <ul>
