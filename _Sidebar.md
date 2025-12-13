@@ -1,6 +1,14 @@
 <h1>
-  <a href="/home">Home</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
 </h1>
+
+<ul>
+  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#주요-기능">주요 기능</a></li>
+  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#팀원-소개">팀원 소개</a></li>
+  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#프로젝트-구조">프로젝트 구조</a></li>
+  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#기술-스택">기술 스택</a></li>
+  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#프로젝트-일정">프로젝트 일정</a></li>
+</ul>
 
 <hr />
 
