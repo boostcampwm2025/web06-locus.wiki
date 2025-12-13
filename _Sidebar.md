@@ -1,5 +1,5 @@
 <h1>
-  <a href="/home">🏠 Home</a>
+  <a href="/home">Home</a>
 </h1>
 
 <ul>
@@ -12,7 +12,7 @@
 
 <hr />
 
-<h1>📦 Product Overview</h1>
+<h1>Product Overview</h1>
 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94">서비스 개요</a></li>
@@ -23,7 +23,7 @@
 
 <hr />
 
-<h1>🗓 Weekly Sprint Log</h1>
+<h1>Weekly Sprint Log</h1>
 
 <details>
   <summary>스프린트 로그</summary>
