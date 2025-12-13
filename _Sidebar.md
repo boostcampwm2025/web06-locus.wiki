@@ -2,14 +2,6 @@
   <a href="/home">Home</a>
 </h1>
 
-<ul>
-  <li><a href="/home#주요-기능">주요 기능</a></li>
-  <li><a href="/home#팀원-소개">팀원 소개</a></li>
-  <li><a href="/home#프로젝트-구조">프로젝트 구조</a></li>
-  <li><a href="/home#기술-스택">기술 스택</a></li>
-  <li><a href="/home#프로젝트-일정">프로젝트 일정</a></li>
-</ul>
-
 <hr />
 
 <h1>Product Overview</h1>
