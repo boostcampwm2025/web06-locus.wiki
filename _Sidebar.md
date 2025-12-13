@@ -19,10 +19,7 @@
 <h1>
  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log"> Weekly Sprint Log</h1>
 
-<details>
-  <summary>스프린트 로그</summary>
-  <ul>
-    <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차 스프린트 - 프로토타입 착수</a></li>
-  </ul>
-</details>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차 스프린트 - 프로토타입 착수</a></li>
+</ul>
