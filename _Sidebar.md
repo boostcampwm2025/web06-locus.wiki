@@ -2,17 +2,10 @@
   <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
 </h1>
 
-<ul>
-  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#주요-기능">주요 기능</a></li>
-  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#팀원-소개">팀원 소개</a></li>
-  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#프로젝트-구조">프로젝트 구조</a></li>
-  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#기술-스택">기술 스택</a></li>
-  <li>↳ <a href="https://github.com/boostcampwm2025/web06-locus/wiki#프로젝트-일정">프로젝트 일정</a></li>
-</ul>
-
 <hr />
 
-<h1>Product Overview</h1>
+<h1>
+<a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview"> 📍 Product Overview</h1>
 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94">서비스 개요</a></li>
@@ -23,12 +16,13 @@
 
 <hr />
 
-<h1>Weekly Sprint Log</h1>
+<h1>
+ <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log"> Weekly Sprint Log</h1>
 
 <details>
   <summary>스프린트 로그</summary>
   <ul>
-    <li><a href="/sprint/2025-12-1주차">2025-12 1주차</a></li>
-    <li><a href="/sprint/2025-12-2주차">2025-12 2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차 스프린트 - 프로토타입 착수</a></li>
   </ul>
 </details>
