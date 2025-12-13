@@ -1,11 +1,11 @@
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">Home</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
 </h1>
 
 <hr />
 
 <h1>
-<a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">Product Overview</h1>
+<a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">🗺️ Product Overview</h1>
 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94">서비스 개요</a></li>
@@ -18,7 +18,7 @@
 <hr />
 
 <h1>
- <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log"> Weekly Sprint Log</h1>
+ <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ Weekly Sprint Log</h1>
 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
