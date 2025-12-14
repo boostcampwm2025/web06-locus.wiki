@@ -64,7 +64,7 @@
     <tr>
       <td align="center"><b>함께 즐겁게 해내자뽀니!</b></td>
       <td align="center"><b>이제 쉬러 가고 싶구 꾸래...</b></td>
-      <td align="center"><b>피넛 한 줄 소개</b></td>
+      <td align="center"><b>재밌게 하자!포실!</b></td>
       <td align="center"><b>어서 빨리 눈 뜨고 앉아서 코딩행핑</b></td>
       <td align="center"><b>개발이 말랑말랑 새어버려, 말랑!</b></td>
     </tr>
