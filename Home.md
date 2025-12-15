@@ -116,6 +116,18 @@
 
 ---
 
+## 📋 주요문서
+
+프로젝트 관련 주요 문서는 아래 링크에서 확인할 수 있습니다.
+
+- 📝 **[노션 (Notion)](https://www.notion.so/WEB06-2c3d67b99e8080968cb9ccf26f1b2d2f?source=copy_link)**  
+  → 회의록 및 간단한 기록
+
+- 🎨 **[피그잼 (FigJam)](https://www.figma.com/board/ehq3b8UVm6A5GiSLSO152v/Pigjam-Test?node-id=0-1&t=pCEmbxyic2FSsq2n-1)**  
+  → 전체 회의, 기획 등
+
+---
+
 ## 현재 프로젝트 상태
 
 **Sprint 2 — 백로그 & 프로토타입**
