@@ -126,6 +126,10 @@
 - 🎨 **[피그잼 (FigJam)](https://www.figma.com/board/ehq3b8UVm6A5GiSLSO152v/Pigjam-Test?node-id=0-1&t=pCEmbxyic2FSsq2n-1)**  
   → 전체 회의, 기획 등
 
+- 📱 **[전체 페이지 UI 흐름 (Figma)]**(https://www.figma.com/design/0PFs4g91g1UMxzWqOROtZt/Lucus-%E2%80%94-Full-App-UI?node-id=2-6&t=t4UfIWVSbgBfYwbm-1)  
+  → Lucus의 모든 화면을 포함한 UI 자료
+
+
 ---
 
 ## 현재 프로젝트 상태
@@ -160,4 +164,4 @@
   각 문서에서 다루며, 필요 시 Home에는 요약만 반영합니다.
 ---
 
-_마지막 업데이트: 2025-12-14_
+_마지막 업데이트: 2025-12-17_
