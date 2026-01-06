@@ -28,35 +28,35 @@
       <td align="center">
         <div style="width: 150px; height: 150px; background: linear-gradient(135deg, #fdfdcd 0%, #fdd7d7 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/Y3DgEweCwYmeGLqTRZa2xBvoZ-kshqQR_AhEEy7spFCUT3omoIDM_gfG88brviPpBd6GBw3PH6v2F3SZkRQnYeLPsNIzaDSthmoBpKYm8dEXDAwEm8PGPfPjMHGMnrTBDTKtVdC9q5JcR5gnp-13jQ.webp" alt="그루" width=150 />
+            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2Mocr8pSoPstbTR0wX2Tz67jE-GB8ICwxEI84KBN3t3MeyfrapkXSLKtRzKzIdRuowH3GqgzDPae48duCZpg2CXrdsSqDtOIEXAVo_w_Bx2BIG2v63y4E97gh9jAN6H212x7sHuMhyHaAm3NZmk8M9mze4.webp" alt="그루" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #83c5be; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/t873t6bTzV6VFgMeoLJNVKfdmr7CFT1yehlhgN6hOH2m_pJKyure5Zy5pBZJLjuhmWw4ERITTxITtwir10I1cd4WSR1R_vdWYKxNla6Ve-PRvZJuY7-tSyFl-EhvDpdehr7uMIqUHXFjLDtsCZi78A.webp" alt="휴고" width=150 />
+            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MocixVKQBS8q6dLq53sP5fjD3jgUQZ1jNV5Z--EcCDW2Z_M8KAmnRZ3ISWwuhLL5NsOYC8ddlWX5JjOGZQL0DVkkzBoLkdMhgtcZ6kLkxo8wbwwaBO5r4XVeH7HzwgMYMS4gsG3RSWcqIOI0jwYSeNkGk.webp" alt="휴고" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #cee958; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/EsYLmI5KwOfCSCI3aaYPXcRIt7Gg5X3CFefmDyme_r3H51hhWqhteDxp-0nfLGPRuW_0kvGLXs89Zfj4g4pOjUd4YGJbMd8Huti0AQ3MUWvWbGwthnbF1Lx4GLqJqG70SB7Ino1gMdh_iasxwDasOw.webp" alt="피넛" width=150 />
+            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MockVjyaLGpmGgAprToUxQN4l7XdsK7Z_pEOilac_3lNMWkt0009iDcp7OrxMT1Wafd-FhaRHftQr79zAC9vtFkp-q5vKIzx-ngUzzSLlAI-wT06Z1vX_wMt0KpoZhYqHToRQ1-TXKTO3RHU8_CwCOtMA.webp" alt="피넛" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #b6baf1; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/JOfsAoMpalkr30oVIUxSXyd9A-ofHJWhw-Q2XQG8IR3EWcdrVJnDF-cUQKw2Escib01_5sLWoqcFN6geQXIpLAnWYbgcskcxEeUjnqiNJbUmhrL8GRKzy_qazVm9io4AoJAQ082oqahStgUAIQkmiQ.webp" alt="아리" width=150 />
+            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MocqtTKoztLYrSruequUKWQiZpVEe_JK9IU9MVdkavavSssVj3WkE81mAdeBTt6mcNrIJ6IHCrdLHFNjxuAJQbgMr4KbzdUuczpGRUijAoSyDxqKa6B8PZKM_iuRgJhsv1l-F86aLExckrnt_Af-cWCnY.webp" alt="아리" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: linear-gradient(135deg, #d5adef 0%, #f27d77 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/OpD49IZaG8dRMoemMT4g8apePgIJu2ZTBiQvIUWmm5NGSKVa4XJ_L-r-m7RYDofQ_uq5eIq0AIBUZGu1oDc1lDlwx55soAqkg6ceru1dO-_Lf2_AUTlbj2HUz5w8jp-I-V_BQk4REycZxgHqlu7PIQ.webp" alt="민다" width=150 />
+            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2Mocv3oXyDUTiQzUGMfD66FAY1QV4nkTr2ALXZzS1Qc5jzuLvum3--JGTVyNtIdjAkHXHpL9A5rczz5hJD7-IzCUCjF4CS5NRmlYtOLzVZ5JdqYA0HhADn6Ml-M-bojHbItWbKYFmi6uruLzTqdSghkUQo.webp" alt="민다" width=150 />
           </span>
         </div>
       </td>
@@ -164,4 +164,4 @@
   각 문서에서 다루며, 필요 시 Home에는 요약만 반영합니다.
 ---
 
-_마지막 업데이트: 2025-12-17_
+_마지막 업데이트: 2025-01-06_
