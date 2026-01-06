@@ -127,7 +127,7 @@
   → 전체 회의, 기획 등
 
 - 📱 **[UI 디자인 (Figma)](https://www.figma.com/design/0PFs4g91g1UMxzWqOROtZt/Lucus-%E2%80%94-Full-App-UI?node-id=2-6&t=t4UfIWVSbgBfYwbm-1)**    
-  → Lucus의 모든 화면을 포함한 UI 자료
+  → Locus의 모든 화면을 포함한 UI 자료
 
 
 ---
