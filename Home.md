@@ -35,14 +35,14 @@
       <td align="center">
         <div style="width: 150px; height: 150px; background: #83c5be; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MocixVKQBS8q6dLq53sP5fjD3jgUQZ1jNV5Z--EcCDW2Z_M8KAmnRZ3ISWwuhLL5NsOYC8ddlWX5JjOGZQL0DVkkzBoLkdMhgtcZ6kLkxo8wbwwaBO5r4XVeH7HzwgMYMS4gsG3RSWcqIOI0jwYSeNkGk.webp" alt="휴고" width=150 />
+            <img src="https://i.namu.wiki/i/NEgxNX2kmrVZTxlnn22-IZ2JN-gCl1l3bDzVoQMKPY8BZL3BluZ1sx8l8l4WZ2PzlXQlCiSeLIvDZcKD7LzQRQycfTSjGF4w7Drd5JIFjCdItFXKN40czTh-jqwdrt5nb-5a90EoDknNKvGccUIA-g.webp" alt="휴고" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #cee958; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MockVjyaLGpmGgAprToUxQN4l7XdsK7Z_pEOilac_3lNMWkt0009iDcp7OrxMT1Wafd-FhaRHftQr79zAC9vtFkp-q5vKIzx-ngUzzSLlAI-wT06Z1vX_wMt0KpoZhYqHToRQ1-TXKTO3RHU8_CwCOtMA.webp" alt="피넛" width=150 />
+            <img src="https://i.namu.wiki/i/qBzEwXPufFTnzT73Ud03CHjSPQXZnpRFdMelzMGPzt5zOUL5iHe4aYhaxvgd7I_k3jwe4BmI-O5LfIIhuNysSkQvD8skUmLJvhkMIcD2m5S-WyUJJsd8Ca31fvoxMZPa_p5hHZobtk-XkUhUdrKkZg.webp" alt="피넛" width=150 />
           </span>
         </div>
       </td>
