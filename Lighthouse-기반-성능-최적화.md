@@ -44,8 +44,6 @@
 
 HTML 파일에 초기 로딩 페이지를 직접 포함하여, JavaScript 실행 전에도 사용자에게 콘텐츠를 보여줍니다.
 
-**위치**: `apps/web/index.html`
-
 ```html
 <!-- 초기 로딩 페이지 - React 마운트 전에 표시 -->
 <div id="initial-loading">
@@ -55,8 +53,6 @@ HTML 파일에 초기 로딩 페이지를 직접 포함하여, JavaScript 실행
 </div>
 <div id="root"></div>
 ```
-
-**제거 로직**: `apps/web/src/main.tsx`
 
 ```typescript
 const removeInitialLoading = () => {
@@ -93,8 +89,6 @@ CSS 파일을 다운로드하고 파싱할 때까지 로딩 페이지가 제대�
 
 로딩 페이지에 필요한 CSS를 `<style>` 태그로 HTML에 직접 인라인 처리했습니다.
 
-**위치**: `apps/web/index.html`의 `<head>` 섹션
-
 ```html
 <style>
   /* 로딩 페이지를 위한 Critical CSS - 빠른 LCP를 위해 인라인으로 작성 */
@@ -120,8 +114,6 @@ CSS 파일을 다운로드하고 파싱할 때까지 로딩 페이지가 제대�
 ### 3. LCP 대상 이미지 최적화
 
 #### 적용한 최적화 기법
-
-**위치**: `apps/web/index.html`
 
 ```html
 <!-- 1. Preload: 이미지를 우선적으로 다운로드 -->
@@ -164,8 +156,6 @@ JavaScript 파일 크기가 커져서 초기 로딩 시간이 길어집니다.
 
 ##### 4-1. Sentry 지연 로딩
 
-**위치**: `apps/web/src/main.tsx`
-
 ```typescript
 /**
  * Sentry 지연 로딩 로직
@@ -201,8 +191,6 @@ const initializeSentry = () => {
 };
 ```
 
-**Sentry 래퍼**: `apps/web/src/shared/utils/sentryWrapper.ts`
-
 이 래퍼를 통해 Sentry가 초기 번들에 포함되지 않고, 필요할 때만 동적으로 로드됩니다.
 
 ```typescript
@@ -222,8 +210,6 @@ async function loadSentry(): Promise<SentryModule> {
 ```
 
 ##### 4-2. React Router 페이지 단위 코드 스플리팅
-
-**위치**: `apps/web/src/router/index.tsx`
 
 ```typescript
 import { Suspense, lazy } from 'react';
@@ -312,7 +298,7 @@ PNG 이미지는 파일 크기가 커서 네트워크 전송 시간이 길고,
 
 **구현**: [초기 로딩 성능 최적화 - 4-2 섹션](#4-2-react-router-페이지-단위-코드-스플리팅) 참고
 
-**효과**:
+**효과**
 
 - ✔️ 초기 번들에서 모든 페이지 코드 제외
 - ✔️ 필요한 페이지만 동적으로 로드하여 네트워크 사용량 감소
@@ -328,7 +314,7 @@ PNG 이미지는 파일 크기가 커서 네트워크 전송 시간이 길고,
 
 배럴 파일을 제거하고 각 파일에서 필요한 아이콘만 개별적으로 import하도록 변경했습니다.
 
-**변경 전**:
+**변경 전**
 
 ```typescript
 // icons/index.ts
@@ -340,7 +326,7 @@ export { Icon2 } from './Icon2';
 import { Icon1 } from '@/icons'; // 모든 아이콘이 번들에 포함됨
 ```
 
-**변경 후**:
+**변경 후**
 
 ```typescript
 // 사용하는 곳
@@ -366,8 +352,6 @@ DNS 조회와 연결 설정에 시간이 걸립니다.
 #### 해결 방법
 
 HTML의 `<head>`에 `preconnect`와 `dns-prefetch`를 추가하여 미리 연결을 준비합니다.
-
-**위치**: `apps/web/index.html`
 
 ```html
 <!-- 네이버 지도 SDK 도메인 사전 연결 -->
