@@ -353,11 +353,10 @@ VITE_APP_VERSION=1.0.0  # 선택사항, release 태깅용
 
 ---
 
-## 📚 참고 자료
+## 📑 참고 자료
 
 - [Sentry React 문서](https://docs.sentry.io/platforms/javascript/guides/react/)
 - [Sentry Breadcrumbs](https://docs.sentry.io/platforms/javascript/enriching-events/breadcrumbs/)
-- [React Error Boundary](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary)
 
 ---
 
