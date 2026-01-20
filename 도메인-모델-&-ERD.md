@@ -57,7 +57,7 @@ Record ──(event)──> Outbox
 ## 참고 링크
 
 - [ERD 상세 문서](https://www.notion.so/ERD-2ccd67b99e8080e494fcdf6524e501f3?source=copy_link)  
-- [시스템 아키텍처](./archiecture.md)
+- [시스템 아키텍처](https://github.com/boostcampwm2025/web06-locus/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94)
 
 ---
 
