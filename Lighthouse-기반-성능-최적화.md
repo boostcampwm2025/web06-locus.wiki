@@ -23,13 +23,13 @@
 
 ### 작업 전
 
-<img src="https://i.imgur.com/VXEPwdT.png" alt="lighthouse 결과" width=600>
+<img src="https://i.imgur.com/VXEPwdT.png" alt="lighthouse 결과" width=400>
 
 ### 작업 후
 
-<img src="https://i.imgur.com/Fi0CBKa.png" alt="lighthouse 최적화 결과" width=600>
+<img src="https://i.imgur.com/Fi0CBKa.png" alt="lighthouse 최적화 결과" width=400>
 
-<img src="https://i.imgur.com/7i2g8GF.png" alt="lighthouse 각 항목" width=600>
+---
 
 ## 🚀 초기 로딩 성능 최적화 (LCP / FCP 중심)
 
