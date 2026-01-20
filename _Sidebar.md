@@ -73,7 +73,7 @@
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차 스프린트 - 프로토타입 착수</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-(2%EC%A3%BC%EC%B0%A8-~-%203%EC%A3%BC%EC%B0%A8)">인터미션</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03-(2025.12.22-~-12.27)">3주차 스프린트 - MVP 구현 1</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04-(2025.12.29-~-01.03)">4주차 스프린트 - MVP 구현 2</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05-(2025.01.05-~-01.10)">5주차 스프린트 - 통합/안정화</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03-(2025.01.05-~-01.09)">3주차 스프린트 - MVP 구현 1</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04-(2025.01.12-~-01.16)">4주차 스프린트 - MVP 구현 2</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05-(2025.01.19-~-01.23)">5주차 스프린트 - 통합/안정화</a></li>
 </ul>
