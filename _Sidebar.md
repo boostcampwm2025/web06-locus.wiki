@@ -18,15 +18,20 @@
 
 <h1>🎨 Frontend</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/UI-Flow">사용 흐름 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">모바일 · 데스크톱 지원 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-Lazy-Loading">지도 화면 성능 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-SDK-Optimization">지도 렌더링 최적화</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/UI-Flow">UI 흐름 및 상태 전환</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">반응형 UI 구조 (모바일·데스크톱)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-Lazy-Loading">지도 인스턴스 지연 로딩</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-SDK-Optimization">지도 SDK 렌더링 최적화</a></li>
 </ul>
 
 <hr />
 
 <h1>⚙️ Backend</h1>
+
+<h2>도메인 · 데이터 설계</h2>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ERD">ERD 및 테이블 설계</a></li>
+</ul>
 
 <h2>검색 시스템 설계</h2>
 <ul>
