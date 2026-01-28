@@ -30,7 +30,7 @@
 
 <h2>도메인 · 데이터 설계</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ERD">ERD 및 테이블 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8-&-ERD">ERD 및 테이블 설계</a></li>
 </ul>
 
 <h2>검색 시스템 설계</h2>
