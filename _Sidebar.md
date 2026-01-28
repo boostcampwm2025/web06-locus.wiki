@@ -37,19 +37,19 @@
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Why-ES">Elasticsearch 도입 배경과 설계 결정</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ES-Index-Settings">검색 인덱스 설계 및 키워드 검색 구조</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">검색 동기화 구조 (Outbox + RabbitMQ)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">[Outbox & RabbitMQ] 검색 동기화 구조</a></li>
 </ul>
 
 <h2>알림 시스템 아키텍처</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Firebase">푸시 알림 아키텍처 (Firebase)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Redis">알림 상태 관리 전략 (Redis)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-RabbitMQ">비동기 알림 처리 구조 (RabbitMQ)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Firebase">[Firebase] 푸시 알림 아키텍처</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Redis">[Redis] 알림 상태 관리 전략</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-RabbitMQ">[RabbitMQ] 비동기 알림 처리 구조</a></li>
 </ul>
 
 <h2>공간 데이터 처리</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS">공간 데이터 저장 전략 (PostGIS)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS">[PostGIS] 공간 데이터 저장 전략</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry">ORM 한계 대응 및 Geometry 처리</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius">좌표계 차이와 반경 검색 설계</a></li>
 </ul>
