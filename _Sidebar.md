@@ -1,11 +1,11 @@
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 홈</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
 </h1>
 
 <hr />
 
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">🗺️ 프로젝트 개요</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">🗺️ Project Overview</a>
 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/서비스-개요">Locus 한눈에 보기</a></li>
@@ -16,7 +16,7 @@
 
 <hr />
 
-<h2>🎨 프론트엔드</h2>
+<h1>🎨 Frontend</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/UI-Flow">사용 흐름 설계</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">모바일 · 데스크톱 지원 설계</a></li>
@@ -26,35 +26,35 @@
 
 <hr />
 
-<h2>⚙️ 백엔드</h2>
+<h1>⚙️ Backend</h1>
 
-<h3>검색 시스템 설계</h3>
+<h2>검색 시스템 설계</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Why-ES">Elasticsearch 도입 배경과 설계 결정</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ES-Index-Settings">검색 인덱스 설계 및 키워드 검색 구조</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">검색 동기화 구조 (Outbox + RabbitMQ)</a></li>
 </ul>
 
-<h3>알림 시스템 아키텍처</h3>
+<h2>알림 시스템 아키텍처</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Firebase">푸시 알림 아키텍처 (Firebase)</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Redis">알림 상태 관리 전략 (Redis)</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-RabbitMQ">비동기 알림 처리 구조 (RabbitMQ)</a></li>
 </ul>
 
-<h3>공간 데이터 처리</h3>
+<h2>공간 데이터 처리</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS">공간 데이터 저장 전략 (PostGIS)</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry">ORM 한계 대응 및 Geometry 처리</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius">좌표계 차이와 반경 검색 설계</a></li>
 </ul>
 
-<h3>기록 연결 구조</h3>
+<h2>기록 연결 구조</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostgreSQL-CTE">CTE 기반 기록 연결 조회 구조</a></li>
 </ul>
 
-<h3>운영 인프라 설계 (NCP)</h3>
+<h2>운영 인프라 설계 (NCP)</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design">운영 인프라 아키텍처 설계</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG">CI 환경에서의 네트워크 보안 제어</a></li>
@@ -64,7 +64,7 @@
 <hr />
 
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ 개발 과정 기록</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ Sprint log</a>
 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01">1주차</a></li>
