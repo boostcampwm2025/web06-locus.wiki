@@ -1,79 +1,76 @@
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 Home</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki">🏠 홈</a>
 </h1>
 
 <hr />
 
 <h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">🗺️ Product Overview</a>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Product-Overview">🗺️ 프로젝트 개요</a>
 </h1>
-
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94">서비스 개요</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%AC%B8%EC%A0%9C%C2%B7%EC%9C%A0%EC%A0%80%C2%B7%EA%B0%80%EC%B9%98">문제·유저·가치</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">기능 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%8B%A4%ED%96%89-%EA%B3%84%ED%9A%8D">실행 계획</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80-(lucus-Principles)">판단 기준</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/서비스-개요">Locus 한눈에 보기</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/문제-유저-가치">문제 · 유저 · 가치</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/기능-설계">핵심 기능 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/판단-기준">설계 판단 기준</a></li>
+</ul>
+
+<hr />
+
+<h2>🎨 프론트엔드</h2>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/UI-Flow">사용 흐름 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">모바일 · 데스크톱 지원 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-Lazy-Loading">지도 화면 성능 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-SDK-Optimization">지도 렌더링 최적화</a></li>
+</ul>
+
+<hr />
+
+<h2>⚙️ 백엔드</h2>
+
+<h3>검색 시스템 설계</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Why-ES">Elasticsearch 도입 배경과 설계 결정</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ES-Index-Settings">검색 인덱스 설계 및 키워드 검색 구조</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">검색 동기화 구조 (Outbox + RabbitMQ)</a></li>
+</ul>
+
+<h3>알림 시스템 아키텍처</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Firebase">푸시 알림 아키텍처 (Firebase)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Redis">알림 상태 관리 전략 (Redis)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-RabbitMQ">비동기 알림 처리 구조 (RabbitMQ)</a></li>
+</ul>
+
+<h3>공간 데이터 처리</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS">공간 데이터 저장 전략 (PostGIS)</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry">ORM 한계 대응 및 Geometry 처리</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius">좌표계 차이와 반경 검색 설계</a></li>
+</ul>
+
+<h3>기록 연결 구조</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostgreSQL-CTE">CTE 기반 기록 연결 조회 구조</a></li>
+</ul>
+
+<h3>운영 인프라 설계 (NCP)</h3>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design">운영 인프라 아키텍처 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG">CI 환경에서의 네트워크 보안 제어</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/CI-CD">CI/CD 파이프라인 설계</a></li>
 </ul>
 
 <hr />
 
 <h1>
-  🧑‍💻 Collaboration & Workflow
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ 개발 과정 기록</a>
 </h1>
-
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Workflow---PR-Strategy">PR 전략 (브랜치/리뷰/머지 규칙)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Workflow---PR-Stacking">PR 스택 쌓기 가이드 (Stacked PR)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Issue-Tracking---Templates">Issue 템플릿 사용법 (Bug/Feat/Chore/QA 등)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Discussions---Guide">Discussions 운영 가이드</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Release---Process">릴리즈 프로세스 (Tag/Release Note/배포)</a></li>
-</ul>
-
-<hr />
-
-<h1>
-  🧱 System &amp; Architecture
-</h1>
-
-<ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94">아키텍처 개요</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8-%26-ERD">도메인 모델 &amp; ERD</a></li>
-</ul>
-
-<hr />
-
-<h1>
-  🔐 Auth &amp; Runtime Strategy
-</h1>
-
-<ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9D%B8%EC%A6%9D-%26-%EB%9D%BC%EC%9A%B0%ED%8C%85-%EC%A0%84%EB%9E%B5">인증 &amp; 라우팅 전략</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%A0%84%EC%97%AD-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81">전역 에러 핸들링</a></li>
-</ul>
-
-<hr />
-
-<h1>
-  🖥️ Observability &amp; Performance
-</h1>
-
-<ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sentry-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B0%80%EC%9D%B4%EB%93%9C">Sentry 모니터링 가이드</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Lighthouse-%EA%B8%B0%EB%B0%98-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">Lighthouse 기반 성능 최적화</a></li>
-</ul>
-
-<hr />
-
-<h1>
-  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ Weekly Sprint Log</a>
-</h1>
-
-<ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차 스프린트 - 기획 확정</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차 스프린트 - 프로토타입 착수</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-(2%EC%A3%BC%EC%B0%A8-~-%203%EC%A3%BC%EC%B0%A8)">인터미션</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03-(2025.01.05-~-01.09)">3주차 스프린트 - MVP 구현 1</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04-(2025.01.12-~-01.16)">4주차 스프린트 - MVP 구현 2</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05-(2025.01.19-~-01.23)">5주차 스프린트 - 통합/안정화</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Intermission">인터미션</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03">3주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04">4주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05">5주차</a></li>
 </ul>
