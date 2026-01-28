@@ -22,6 +22,8 @@
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">반응형 UI 구조 (모바일·데스크톱)</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-Lazy-Loading">지도 인스턴스 지연 로딩</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-SDK-Optimization">지도 SDK 렌더링 최적화</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Lighthouse-%EA%B8%B0%EB%B0%98-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">Lighthouse 기반 성능 분석 및 최적화</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sentry-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B0%80%EC%9D%B4%EB%93%9C">Sentry 기반 프론트엔드 오류 모니터링</a></li>
 </ul>
 
 <hr />
