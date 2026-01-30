@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://i.imgur.com/oLtLtnp.png" alt="해피 코딩" width=1280>
+<img src="https://i.imgur.com/ozdbOIY.png" alt="해피 코딩" width=1280>
 </div>
 
 # Locus 프로젝트
