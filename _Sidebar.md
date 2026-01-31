@@ -37,7 +37,7 @@
 
 <h2>검색 시스템 설계</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Why-ES">Elasticsearch 도입 배경과 설계 결정</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Elasticsearch-%EB%8F%84%EC%9E%85-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EC%84%A4%EA%B3%84">Elasticsearch 도입 배경과 설계 결정</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ES-Index-Settings">검색 인덱스 설계 및 키워드 검색 구조</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">[Outbox & RabbitMQ] 검색 동기화 구조</a></li>
 </ul>
