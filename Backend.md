@@ -32,9 +32,9 @@
 
 ### 2. 검색 시스템 설계
 
-👉 [Elasticsearch 도입 배경과 설계 결정](https://github.com/boostcampwm2025/web06-locus/wiki/Elasticsearch-도입-배경과-설계)
-👉 [검색 인덱스 설계 및 키워드 검색 구조](https://github.com/boostcampwm2025/web06-locus/wiki/검색-인덱스-설계-및-키워드-검색-구조)
-👉 [[Outbox & RabbitMQ] 검색 동기화 구조](https://github.com/boostcampwm2025/web06-locus/wiki/[Outbox-&-RabbitMQ]-검색-동기화-구조)
+👉 [Elasticsearch 도입 배경과 설계 결정](https://github.com/boostcampwm2025/web06-locus/wiki/Elasticsearch-도입-배경과-설계)  
+👉 [검색 인덱스 설계 및 키워드 검색 구조](https://github.com/boostcampwm2025/web06-locus/wiki/검색-인덱스-설계-및-키워드-검색-구조)  
+👉 [[Outbox & RabbitMQ] 검색 동기화 구조](https://github.com/boostcampwm2025/web06-locus/wiki/[Outbox-&-RabbitMQ]-검색-동기화-구조)  
 
 - DB 조회와 검색 책임 분리
 - 이벤트 기반 동기화 구조
@@ -49,8 +49,8 @@
 
 ### 3. 알림 시스템 아키텍처
 
-👉 [[Firebase] 푸시 알림 아키텍처](https://github.com/boostcampwm2025/web06-locus/wiki/[Firebase]-푸시-알림-아키텍처)
-👉 [[Redis] 알림 상태 관리 전략](https://github.com/boostcampwm2025/web06-locus/wiki/[Redis]-알림-상태-관리-전략)
+👉 [[Firebase] 푸시 알림 아키텍처](https://github.com/boostcampwm2025/web06-locus/wiki/[Firebase]-푸시-알림-아키텍처)  
+👉 [[Redis] 알림 상태 관리 전략](https://github.com/boostcampwm2025/web06-locus/wiki/[Redis]-알림-상태-관리-전략)  
 👉 [[RabbitMQ] 비동기 알림 처리 구조](https://github.com/boostcampwm2025/web06-locus/wiki/[RabbitMQ]-비동기-알림-처리-구조)
 
 - 사용자 이벤트 기반 알림 처리
@@ -66,8 +66,8 @@
 
 ### 4. 공간 데이터 처리
 
-👉 [[PostGIS] 공간 데이터 저장 전략](https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS-공간-데이터-저장-전략)
-👉 [ORM 한계 대응 및 Geometry 처리](https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry)
+👉 [[PostGIS] 공간 데이터 저장 전략](https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS-공간-데이터-저장-전략)  
+👉 [ORM 한계 대응 및 Geometry 처리](https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry)  
 👉 [좌표계 차이와 반경 검색 설계](https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius)
 
 - 위치 기반 기록 저장 방식
@@ -98,10 +98,8 @@
 
 ### 6. 인프라 설계 (NCP)
 
-👉 [운영 인프라 아키텍처 설계](https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design)
-
-👉 [CI 환경에서의 네트워크 보안 제어](https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG)
-
+👉 [운영 인프라 아키텍처 설계](https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design)  
+👉 [CI 환경에서의 네트워크 보안 제어](https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG)  
 👉 [CI/CD 파이프라인 설계](https://github.com/boostcampwm2025/web06-locus/wiki/CI-CD)
 
 - Dev / Prod 환경 분리
