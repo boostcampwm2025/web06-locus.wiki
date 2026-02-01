@@ -177,4 +177,4 @@ const waitForContainerSize = (): Promise<boolean> => {
 
 ---
 
-*마지막 업데이트: 2026-02-01*
+*마지막 업데이트: 2026-02-02*
