@@ -120,7 +120,7 @@ Locus는 위치 기반 메모 서비스로, 사용자가 특정 장소에 기록
 
 ### Selected Option
 
-**Choice**: [[#option-3-postgresql--postgis]]
+**Choice**: [Option 3: PostgreSQL + PostGIS](#option-3-postgresql--postgis)
 
 ### Key Rationale
 <!-- 이 옵션을 선택한 핵심 이유 3-5개 -->
