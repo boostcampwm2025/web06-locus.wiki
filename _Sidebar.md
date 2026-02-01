@@ -72,7 +72,11 @@
 <hr />
 
 
-<h1>⚙️ Backend</h1>
+<h1>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Backend">
+    ⚙️ Backend
+  </a>
+</h1>
 
 <h2>도메인 · 데이터 설계</h2>
 <ul>
