@@ -66,7 +66,7 @@
 
 ### 4. 공간 데이터 처리
 
-👉 [[PostGIS] 공간 데이터 저장 전략](https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS-공간-데이터-저장-전략)  
+👉 [[PostGIS] 공간 데이터 저장 전략](https://github.com/boostcampwm2025/web06-locus/wiki/PostGIS-%E2%80%90-%EA%B3%B5%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5-%EC%A0%84%EB%9E%B5)  
 👉 [ORM 한계 대응 및 Geometry 처리](https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry)  
 👉 [좌표계 차이와 반경 검색 설계](https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius)
 
