@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://i.imgur.com/KmcwRg7.png" alt="위키 배너" width=1000 />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E6E6FA,50:FADADD,100:FFE4E1&width=1280&height=200&section=header&text=Map%20Lazy%20Loading%20SDK&fontSize=60&fontColor=5C4A6A&animation=fadeIn&fontAlignY=40&desc=Needed%20moment%20only%20%7C%20SDK%20loading&descColor=7A6A7A&descAlignY=70&descAlign=60">
 
-> *어떻게 `필요한 순간`에만 지도를 깨울 것인가* 
+> _어떻게 `필요한 순간`에만 지도를 깨울 것인가_
 
 </div>
 
