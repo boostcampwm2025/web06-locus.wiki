@@ -114,7 +114,11 @@
 
 <hr />
 
-<h1>🤝 Team Workflow</h1>
+<h1>
+ <a href="https://github.com/boostcampwm2025/web06-locus/discussions/77">
+   🤝 Team Workflow
+ </a>
+</h1>
 <ul>
   <li>
     <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%ED%8C%80-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-PR-Stacking-%EC%A0%84%EB%9E%B5">
