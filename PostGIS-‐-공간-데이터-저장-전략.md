@@ -131,7 +131,7 @@ Locus는 위치 기반 메모 서비스로, 사용자가 특정 장소에 기록
         - 복합 조건에서 인덱스 활용 제한적
         - 쿼리 플래너가 Full Table Scan 선택 가능성 높음
         - 행 수가 증가할수록 성능 저하
-    - 반면 **R-tree 인덱스**는 2차원 공간을 계층적으로 분할하여 Bounding Box들을 트리 구조로 관리한다. 검색 시 겹치는 Bounding Box만 순회하므로, 불필요한 영역을 건너뛸 수 있어 공간 쿼리에 효율적이다.<sup>[2](#ref2)</sup>
+    - 반면 **R-tree 인덱스**는 2차원 공간을 계층적으로 분할하여 Bounding Box들을 트리 구조로 관리한다. 검색 시 겹치는 Bounding Box만 순회하므로, 불필요한 영역을 건너뛸 수 있어 공간 쿼리에 효율적이다.<sup>[2](#ref2-1)</sup>
     - PostGIS의 GiST(Generalized Search Tree) 인덱스는 R-tree 알고리즘을 구현하여 다음과 같은 연산을 최적화한다:
         - `&&` 연산자 (Bounding Box 겹침 검사)
         - `ST_DWithin` (반경 검색)
@@ -141,10 +141,10 @@ Locus는 위치 기반 메모 서비스로, 사용자가 특정 장소에 기록
         - 실용적 이유
             - **NCP Maps API 호환성**: Reverse Geocoding 등 API의 기본 좌표계
             - **GPS 데이터 원본**: 모바일 기기의 GPS가 WGS84 좌표를 반환하므로 변환 없이 저장
-            - **GeoJSON 표준**: RFC 7946에서 GeoJSON의 기본 좌표계로 정의<sup>[3](#ref3)</sup>
+            - **GeoJSON 표준**: RFC 7946에서 GeoJSON의 기본 좌표계로 정의<sup>[3](#ref3-1)</sup>
         - 기술적 이유
             - **균등한 정확도**: EPSG:3857(Web Mercator)는 극지방에 이를 수록 왜곡 발생, WGS84는 전 세계 동일한 정확도.
-            - **geography 타입 호환**: PostGIS geography 타입<sup>[4](#ref4)</sup>은 항상 EPSG:4326 기준이므로 캐스팅 시 좌표계 변환(ST_Transform) 불필요<sup>[5](#ref5)</sup>
+            - **geography 타입 호환**: PostGIS geography 타입<sup>[4](#ref4-1)</sup>은 항상 EPSG:4326 기준이므로 캐스팅 시 좌표계 변환(ST_Transform) 불필요<sup>[5](#ref5-1)</sup>
             - **정밀도 보존**: 원본 좌표를 변환 없이 저장하여 투영 변환 오차 없음
 3. **OGC(Open Geospatial Consortium) 표준:**
     - OGC는 공간 데이터 처리의 국제 표준화 기구로, "Simple Features for SQL" 스펙을 통해 공간 데이터 타입과 연산 함수를 표준화했다.
@@ -182,12 +182,12 @@ Locus는 위치 기반 메모 서비스로, 사용자가 특정 장소에 기록
 ---
 
 <a id="ref1"></a>
-<a>[1](#ref1-1)</a>: 지구를 완전한 구로 가정하고, 위/경도 두 점 사이의 대원거리를 계산하는 수학 공식. 위/경도 좌표는 평면 좌표가 아닌 각도이며, 지구 곡률을 고려해야 하기 떄문에 구면 삼각법을 기반으로 한 거리 계산이 필요하다. <br />
+<a>[[1]](#ref1-1)</a>: 지구를 완전한 구로 가정하고, 위/경도 두 점 사이의 대원거리를 계산하는 수학 공식. 위/경도 좌표는 평면 좌표가 아닌 각도이며, 지구 곡률을 고려해야 하기 떄문에 구면 삼각법을 기반으로 한 거리 계산이 필요하다. <br />
 <a id="ref2"></a>
-[2]: [15. Spiral Indexing](https://postgis.net/workshops/postgis-intro/indexing.html) <br />
+<a>[[2]](#ref2-1)</a>: [15. Spiral Indexing](https://postgis.net/workshops/postgis-intro/indexing.html) <br />
 <a id="ref3"></a>
-[3]: [RFC 7946에서 정의하는 CRS84](https://datatracker.ietf.org/doc/html/rfc7946#section-4)와 EPSG:4326은 동일한 기준과 값을 다루지만 위도/경도의 순서가 다르다. CRS84는 경도, 위도 순으로, EPSG:4326은 위도, 경도 순으로 작성한다. <br />
+<a>[[3]](#ref3-1)</a>: [RFC 7946에서 정의하는 CRS84](https://datatracker.ietf.org/doc/html/rfc7946#section-4)와 EPSG:4326은 동일한 기준과 값을 다루지만 위도/경도의 순서가 다르다. CRS84는 경도, 위도 순으로, EPSG:4326은 위도, 경도 순으로 작성한다. <br />
 <a id="ref4"></a>
-[4]: PostGIS는 두 가지 공간 데이터 타입을 제공한다. geometry 타입은 2D 평면 좌표계(카르테시안 좌표)이며, 평면 기반으로 빠른 계산이 가능하다. 또한, 대부분의 공간 함수를 지원한다. 반면 geography 타입은 구면 좌표계(지구의 곡률 고려)이며, 구면 계산으로 정확하지만 느리다. 그리고 함수 지원이 제한적이다. 해당 프로젝트에서는 geometry 타입을 기본으로 선택했으며, 대부분의 쿼리(Bounding Box 등)에서 평면 계산으로 더 빠르게 계산할 수 있기 때문이다. <br />
+<a>[[4]](#ref4-1)</a>: PostGIS는 두 가지 공간 데이터 타입을 제공한다. geometry 타입은 2D 평면 좌표계(카르테시안 좌표)이며, 평면 기반으로 빠른 계산이 가능하다. 또한, 대부분의 공간 함수를 지원한다. 반면 geography 타입은 구면 좌표계(지구의 곡률 고려)이며, 구면 계산으로 정확하지만 느리다. 그리고 함수 지원이 제한적이다. 해당 프로젝트에서는 geometry 타입을 기본으로 선택했으며, 대부분의 쿼리(Bounding Box 등)에서 평면 계산으로 더 빠르게 계산할 수 있기 때문이다. <br />
 <a id="ref5"></a>
-[5]: [Chapter 4. Data Management - 4.3. Geography Data Type](https://postgis.net/docs/using_postgis_dbmanagement.html#PostGIS_Geography) <br />
+<a>[[5]](#ref5-1)</a>: [Chapter 4. Data Management - 4.3. Geography Data Type](https://postgis.net/docs/using_postgis_dbmanagement.html#PostGIS_Geography) <br />
