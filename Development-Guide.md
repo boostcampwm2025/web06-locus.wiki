@@ -161,3 +161,7 @@ pnpm db:migrate
 # Prisma Studio 실행 (DB GUI)
 pnpm db:studio
 ```
+
+---
+
+*마지막 업데이트: 2026-02-02*
