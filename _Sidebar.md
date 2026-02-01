@@ -82,15 +82,15 @@
 <h2>검색 시스템 설계</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Elasticsearch-%EB%8F%84%EC%9E%85-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EC%84%A4%EA%B3%84">Elasticsearch 도입 배경과 설계 결정</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/ES-Index-Settings">검색 인덱스 설계 및 키워드 검색 구조</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Search-Sync">[Outbox & RabbitMQ] 검색 동기화 구조</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EA%B2%80%EC%83%89-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B2%80%EC%83%89-%EA%B5%AC%EC%A1%B0">검색 인덱스 설계 및 키워드 검색 구조</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%5BOutbox-&-RabbitMQ%5D-%EA%B2%80%EC%83%89-%EB%8F%99%EA%B8%B0%ED%99%94-%EA%B5%AC%EC%A1%B0">[Outbox & RabbitMQ] 검색 동기화 구조</a></li>
 </ul>
 
 <h2>알림 시스템 아키텍처</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Firebase">[Firebase] 푸시 알림 아키텍처</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-Redis">[Redis] 알림 상태 관리 전략</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Notification-RabbitMQ">[RabbitMQ] 비동기 알림 처리 구조</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%5BFirebase%5D-%ED%91%B8%EC%8B%9C-%EC%95%8C%EB%A6%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">[Firebase] 푸시 알림 아키텍처</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%5BRedis%5D-%EC%95%8C%EB%A6%BC-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5">[Redis] 알림 상태 관리 전략</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%5BRabbitMQ%5D-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%95%8C%EB%A6%BC-%EC%B2%98%EB%A6%AC-%EA%B5%AC%EC%A1%B0">[RabbitMQ] 비동기 알림 처리 구조</a></li>
 </ul>
 
 <h2>공간 데이터 처리</h2>
