@@ -78,8 +78,8 @@ Locus는 위치 기반 메모 서비스로, 사용자가 특정 장소에 기록
 - **Technical Details**: 
 
     ```
-    반경 검색 예시 (개념):
-    SELECT * FROM memos
+    반경 검색 예시:
+    SELECT * FROM records
     WHERE SQRT(POW(latitude - ?, 2) + POW(longitude - ?, 2)) < ?
     → 모든 행에 대해 계산, 인덱스 활용 불가
     ```
