@@ -18,10 +18,31 @@
 
 <h1>🎨 Frontend</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/UI-Flow">UI 흐름 및 상태 전환</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PWA-Desktop">반응형 UI 구조 (모바일·데스크톱)</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-Lazy-Loading">지도 인스턴스 지연 로딩</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Map-SDK-Optimization">지도 SDK 렌더링 최적화</a></li>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%A7%80%EB%8F%84-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%8A%94-%EC%99%9C-%EC%83%81%ED%83%9C-%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-%EB%8B%AC%EB%9D%BC%EC%95%BC-%ED%95%A0%EA%B9%8C">
+      지도 서비스는 왜 상태 설계부터 달라야 할까
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%86%90%EC%9D%80-%ED%95%98%EB%82%98%EC%9D%B8%EB%8D%B0,-%ED%99%94%EB%A9%B4%EC%9D%80-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%84%93%EC%9D%84%EA%B9%8C">
+      손은 하나인데, 화면은 왜 이렇게 넓을까
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%AC%B4%EA%B1%B0%EC%9A%B4-SDK%EC%9D%98-%EC%97%AD%EC%84%A4">
+      무거운 SDK의 역설
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%A7%80%EB%8F%84%EB%8A%94-%EC%99%9C-'%EA%B5%AC%EC%97%AD'-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EC%9B%80%EC%A7%81%EC%97%AC%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80%3F">
+      지도는 왜 '구역' 단위로 움직여야 하는가?
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%B6%88%EC%99%84%EC%A0%84%ED%95%9C-%EC%BD%94%EB%93%9C%EB%A5%BC-%EA%B5%AC%EC%9B%90%ED%95%98%EB%8A%94-30%EC%B4%88%EC%9D%98-%EC%95%88%EC%A0%84%EC%9E%A5%EC%B9%98">
+      불완전한 코드를 구원하는 30초의 안전장치
+    </a>
+  </li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Lighthouse-%EA%B8%B0%EB%B0%98-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">Lighthouse 기반 성능 분석 및 최적화</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sentry-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B0%80%EC%9D%B4%EB%93%9C">Sentry 기반 프론트엔드 오류 모니터링</a></li>
 </ul>
