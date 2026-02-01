@@ -118,10 +118,10 @@
   <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ Sprint log</a>
 </h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01">1주차</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02">2주차</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Intermission">인터미션</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03">3주차</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04">4주차</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05">5주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-(2%EC%A3%BC%EC%B0%A8-~--3%EC%A3%BC%EC%B0%A8)">인터미션</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03-(2025.01.05-~-01.09)">3주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04-(2025.01.12-~-01.16)">4주차</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05-(2025.01.19-~-01.23)">5주차</a></li>
 </ul>
