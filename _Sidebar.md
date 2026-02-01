@@ -114,6 +114,28 @@
 
 <hr />
 
+<h1>🤝 Team Workflow</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/PR-Stacking-Workflow">
+      팀 협업을 위한 PR Stacking 전략
+    </a>
+  </li>
+</ul>
+
+<hr />
+
+<h1>🚀 Development Guide</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Development-Guide">
+      개발 환경 설정 및 실행 가이드
+    </a>
+  </li>
+</ul>
+
+<hr />
+
 <h1>
   <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log">🏃‍♂️ Sprint log</a>
 </h1>
