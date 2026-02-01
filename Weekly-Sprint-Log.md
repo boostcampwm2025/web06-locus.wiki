@@ -27,11 +27,16 @@
 
 ## 주차별 스프린트 로그
 
-| 주차        | 기간                    | 문서                 | 주요 내용       |
-| ----------- | ----------------------- | -------------------- | --------------- |
-| **Week 01** | 2025.12.08 – 2025.12.13 | [Sprint 01](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13)) | 기획 확정       |
-| **Week 02** | 2025.12.15 – 2025.12.19 | [Sprint 02](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19)) | 프로토타입 착수 |
+| 주차            | 기간                    | 문서                       | 주요 내용                           |
+| --------------- | ----------------------- | -------------------------- | ----------------------------------- |
+| **Intermission**| 2025.12 ~ 2026.01       | [Intermission](https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98-(2%EC%A3%BC%EC%B0%A8-~--3%EC%A3%BC%EC%B0%A8)) | 초기 기반 정리, 개발 환경 구축      |
+| **Week 01**     | 2025.12.08 – 2025.12.13 | [Sprint 01](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-01-(2025.12.08-~-12.13))       | 서비스 방향성·핵심 경험(P0) 확정    |
+| **Week 02**     | 2025.12.15 – 2025.12.19 | [Sprint 02](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-02-(2025.12.15-~-12.19))       | P0 경험 루프 시각화, 프로토타입 구현 |
+| **Week 03**     | 2026.01.05 – 2026.01.09 | [Sprint 03](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-03-(2026.01.05-~-01.09))       | 백엔드 환경 셋업, ERD/스펙, 데모 준비 |
+| **Week 04**     | 2026.01.12 – 2026.01.15 | [Sprint 04](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-04-(2026.01.12-~-01.16))       | 기록·연결 P0 구현, 검색/인프라 확장 |
+| **Week 05**     | 2026.01.19 – 2026.01.23 | [Sprint 05](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-05-(2026.01.19-~-01.23))       | 핵심 기능 API, 프론트 연동, 인프라 확장 |
+| **Week 06**     | 2026.01.26 – 2026.01.30 | [Sprint 06](https://github.com/boostcampwm2025/web06-locus/wiki/Sprint-06-(2026.01.26-~-2026.01.30))       | 검색·알림·환경 분리, D3 네트워크 뷰 |
 
 ---
 
-_마지막 업데이트: 2025.12.09_
+_마지막 업데이트: 2026.02.02_
