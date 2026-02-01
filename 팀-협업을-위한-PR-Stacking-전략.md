@@ -41,6 +41,10 @@
 
 ## 왜 Stacked PR을 사용하는가
 
+### 📌 관련 Discussions
+
+- [Git workflow, PR 쌓기(Stacked PR / PR Stack) 방식 제안](https://github.com/boostcampwm2025/web06-locus/discussions/77)
+
 ### 문제 상황
 
 작업 A가 작업 B의 기반이 되는 경우, 기존 방식에서는 다음과 같은 문제가 발생합니다.
