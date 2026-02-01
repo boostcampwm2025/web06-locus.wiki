@@ -16,7 +16,11 @@
 
 <hr />
 
-<h1>🎨 Frontend</h1>
+<h1>
+  <a href="https://github.com/boostcampwm2025/web06-locus/wiki/Frontend">
+    🎨 Frontend
+  </a>
+</h1>
 
 <h2>UI · 인터랙션 · UX 설계</h2>
 <ul>
