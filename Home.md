@@ -2,17 +2,65 @@
 <img src="https://i.imgur.com/ozdbOIY.png" alt="해피 코딩" width=1280>
 </div>
 
-# Locus 프로젝트
+# 🗺️ Locus
 
-## 프로젝트 소개
+> **생각이 떠오른 `장소`를 기록하고,  
+> 그 생각으로 다시 돌아갈 수 있게 돕는  
+> 공간 기반 기억 기록 서비스**
 
-> [!NOTE] 
-> **Locus는 생각이 떠오른 '장소'를 함께 기록하고,  
-> 그 생각으로 다시 돌아갈 수 있게 돕는 공간 기반 기억 기록 서비스입니다.**
+Locus는,  
+어디에서 어떤 생각을 했는지가 기억의 일부라고 믿습니다. 
+
+지도 위에 기록을 남기고,  
+그 기록들이 서로 연결되며,  
+다시 그 장소에 섰을 때 생각의 흐름까지 함께 돌아올 수 있도록 돕습니다.
 
 ---
 
-## 팀 소개
+## 이 위키는 무엇인가요?
+
+이 공간은 **Locus 프로젝트의 결과물이 아니라 과정의 기록**을 아카이빙한 장소입니다.  
+
+- 어떤 문제를 풀려고 했는지  
+- 어떤 선택지 앞에서 고민했는지  
+- 무엇을 검증했고, 무엇을 버렸는지
+
+> **결론보다 판단 과정을 남기는 것**을 목표로 합니다.  
+
+이 위키는 고정된 문서가 아니며,  
+팀의 논의와 실험 결과에 따라 계속 업데이트됩니다.  
+
+---
+
+## 🚀 Quick Start | 어디부터 보면 좋을까요?  
+
+### Locus가 어떤 서비스인지 궁금하다면 
+ - 👉 **[서비스 한눈에 보기](https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94)**  
+  Locus의 핵심 컨셉과 사용자 경험을 빠르게 확인할 수 있습니다. 
+
+### 문제 정의와 기획 배경이 궁금하다면
+ - 👉 **[문제 · 유저 · 가치](https://github.com/boostcampwm2025/web06-locus/wiki/%EB%AC%B8%EC%A0%9C%C2%B7%EC%9C%A0%EC%A0%80%C2%B7%EA%B0%80%EC%B9%98)**  
+  우리가 왜 이 문제를 선택했고, 누구를 위한 서비스인지 정리했습니다.  
+
+### 기능 흐름과 설계 구조가 궁금하다면
+- 👉 **[핵심 기능 설계](https://github.com/boostcampwm2025/web06-locus/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)**  
+  → 주요 기능과 우선순위(P0/P1/P2), 기능 간 연결 흐름을 다룹니다.
+
+### 프론트엔드 설계와 UX 판단이 궁금하다면
+- 👉 **[Frontend 문서 허브](https://github.com/boostcampwm2025/web06-locus/wiki/Frontend)**    
+  → 지도 중심 UX, 상태 설계, 렌더링 전략, 성능 안정화 고민을 담았습니다.  
+ 
+### 백엔드 구조와 데이터 설계가 궁금하다면
+- 👉 **[Backend 문서 허브](https://github.com/boostcampwm2025/web06-locus/wiki/Backend)**  
+  → 도메인 모델링, 검색·알림·공간 데이터·비동기 아키텍처 설계를 설명합니다.  
+
+### 팀이 어떻게 만들어왔는지 궁금하다면 
+- 👉 **[Sprint Log](https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log)**    
+  → 주차별 목표, 실패, 수정, 결과 과정을 기록합니다.  
+
+---
+
+## 팀 Haping
 
 
 <table>
@@ -28,35 +76,35 @@
       <td align="center">
         <div style="width: 150px; height: 150px; background: linear-gradient(135deg, #fdfdcd 0%, #fdd7d7 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2Mocr8pSoPstbTR0wX2Tz67jE-GB8ICwxEI84KBN3t3MeyfrapkXSLKtRzKzIdRuowH3GqgzDPae48duCZpg2CXrdsSqDtOIEXAVo_w_Bx2BIG2v63y4E97gh9jAN6H212x7sHuMhyHaAm3NZmk8M9mze4.webp" alt="그루" width=150 />
+            <img src="https://i.imgur.com/KR5vgIL.png" alt="그루" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #83c5be; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/NEgxNX2kmrVZTxlnn22-IZ2JN-gCl1l3bDzVoQMKPY8BZL3BluZ1sx8l8l4WZ2PzlXQlCiSeLIvDZcKD7LzQRQycfTSjGF4w7Drd5JIFjCdItFXKN40czTh-jqwdrt5nb-5a90EoDknNKvGccUIA-g.webp" alt="휴고" width=150 />
+            <img src="https://i.imgur.com/5OS1fe7.png" alt="휴고" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #cee958; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/qBzEwXPufFTnzT73Ud03CHjSPQXZnpRFdMelzMGPzt5zOUL5iHe4aYhaxvgd7I_k3jwe4BmI-O5LfIIhuNysSkQvD8skUmLJvhkMIcD2m5S-WyUJJsd8Ca31fvoxMZPa_p5hHZobtk-XkUhUdrKkZg.webp" alt="피넛" width=150 />
+            <img src="https://i.imgur.com/C3l1b4C.png" alt="피넛" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: #b6baf1; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2MocqtTKoztLYrSruequUKWQiZpVEe_JK9IU9MVdkavavSssVj3WkE81mAdeBTt6mcNrIJ6IHCrdLHFNjxuAJQbgMr4KbzdUuczpGRUijAoSyDxqKa6B8PZKM_iuRgJhsv1l-F86aLExckrnt_Af-cWCnY.webp" alt="아리" width=150 />
+            <img src="https://i.imgur.com/uhC5u1h.png" alt="아리" width=150 />
           </span>
         </div>
       </td>
       <td align="center">
         <div style="width: 150px; height: 150px; background: linear-gradient(135deg, #d5adef 0%, #f27d77 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; overflow: hidden;">
           <span>
-            <img src="https://i.namu.wiki/i/2uRdf6KAIJyEStPVg2Mocv3oXyDUTiQzUGMfD66FAY1QV4nkTr2ALXZzS1Qc5jzuLvum3--JGTVyNtIdjAkHXHpL9A5rczz5hJD7-IzCUCjF4CS5NRmlYtOLzVZ5JdqYA0HhADn6Ml-M-bojHbItWbKYFmi6uruLzTqdSghkUQo.webp" alt="민다" width=150 />
+            <img src="https://i.imgur.com/6XbLoJs.png" alt="민다" width=150 />
           </span>
         </div>
       </td>
@@ -75,44 +123,6 @@
 ```text
 꺄아~ 빌드 돌리면서 로그로 놀 때가 제~일 행복해~ 해피♥
 ```
----
-
-## 💡 이 위키는 무엇인가요?
-
-이 저장소는 **Locus 프로젝트의 기획·설계·실행 과정을 기록하는 위키**입니다. 
- 
-결과물뿐 아니라,  
-**어떤 판단을 했고, 무엇을 검증했는지**를 문서로 남기는 것을 목표로 합니다.
-
-> [!IMPORTANT]
-> 이 위키는 고정된 문서가 아니라,  
-> 검증 결과와 팀 논의에 따라 계속 업데이트됩니다.
-
----
-
-## 🚀 Quick Start | 문서 바로가기
-
-어디부터 보면 좋을지 상황별로 정리했습니다.
-
-### 처음 보는 분이라면,
-- 👉 **[서비스 개요](https://github.com/boostcampwm2025/web06-locus/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94)**  
-  → Locus가 무엇을 하려는 서비스인지 한 번에 파악할 수 있습니다.
-
-### 문제 정의와 타겟이 궁금하다면,
-- 👉 **[문제 · 유저 · 가치](https://github.com/boostcampwm2025/web06-locus/wiki/%EB%AC%B8%EC%A0%9C%C2%B7%EC%9C%A0%EC%A0%80%C2%B7%EA%B0%80%EC%B9%98)**  
-  → 왜 이 문제를 풀려고 하는지, 누구를 위한 서비스인지 설명합니다.
-
-### 판단 기준과 철학이 궁금하다면,
-- 👉 **[철학 / 판단 기준 문서](https://github.com/boostcampwm2025/web06-locus/wiki/%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80-(lucus-Principles))**  
-  → 모든 UX·기능·기술 선택의 기준이 되는 전제를 정리했습니다.
-
-### 기능과 흐름이 궁금하다면,
-- 👉 **[기능 설계](https://github.com/boostcampwm2025/web06-locus/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)**  
-  → 주요 기능, 우선순위(P0/P1/P2), 기능 간 연결 흐름을 다룹니다.
-
-### 지금 어떻게 만들고 있는지 알고 싶다면,
-- 👉 **[실행 계획 (Planning)](https://github.com/boostcampwm2025/web06-locus/wiki/%EC%8B%A4%ED%96%89-%EA%B3%84%ED%9A%8D)**  
-  → 일정, 마일스톤, 검증 계획, 그리고 여러분께 묻고 싶은 질문을 담고 있습니다.
 
 ---
 
@@ -129,39 +139,17 @@
 - 📱 **[UI 디자인 (Figma)](https://www.figma.com/design/0PFs4g91g1UMxzWqOROtZt/Lucus-%E2%80%94-Full-App-UI?node-id=2-6&t=t4UfIWVSbgBfYwbm-1)**    
   → Locus의 모든 화면을 포함한 UI 자료
 
-
 ---
 
-## 현재 프로젝트 상태
+## 팀 운영 방식
 
-**Sprint 2 — 백로그 & 프로토타입**
+Locus 팀은  
+**데일리 스크럼 · 개인 작업 · 주간 회고**를 중심으로  
+짧은 피드백 루프를 유지하며 프로젝트를 진행합니다.
 
-### 진행 상황
+→ 자세한 운영 방식은 [Sprint Log](https://github.com/boostcampwm2025/web06-locus/wiki/Weekly-Sprint-Log) 문서에서 확인할 수 있습니다.
 
-| 단계                              | 상태       | 설명                           |
-| --------------------------------- | ---------- | ------------------------------ |
-| **서비스 컨셉 및 핵심 가치 정의** | ✔️    | 서비스 정체성과 핵심 경험 정의 |
-| **문제 / 유저 / 가치 정리**       | ✔️    | 문제 정의 및 타겟 유저 분석    |
-| **기능 설계 및 우선순위 정의**    | ✔️    | P0/P1/P2 기능 목록 및 우선순위 |
-| **실행 계획 및 검증 질문 정리**   | ✔️    | 일정, 마일스톤, 검증 계획      |
-| **MVP 구현 준비**                 | ⏳ 진행 중 | 백로그 및 프로토타입 범위 논의 |
 
-### 현재 단계
-
-> [!IMPORTANT] 
-> **MVP 구현을 위한 백로그 및 프로토타입 범위 논의 중**
-
----
-
-## 📂 기타
-
-### 주간 일정
-
-<img src="https://i.imgur.com/QhS8Uo1.jpeg" alt="Haping 주간일정 시간표" width=600>
-
-> [!NOTE]
-> 프로젝트 구조 / 기술 스택 / 세부 일정은  
-  각 문서에서 다루며, 필요 시 Home에는 요약만 반영합니다.
 ---
 
 _마지막 업데이트: 2025-01-06_
