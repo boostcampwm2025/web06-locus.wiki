@@ -63,7 +63,7 @@
 
 <h2>운영 인프라 설계 (NCP)</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design">운영 인프라 아키텍처 설계</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Infra-Design">인프라 아키텍처 설계</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG">CI 환경에서의 네트워크 보안 제어</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/CI-CD">CI/CD 파이프라인 설계</a></li>
 </ul>
