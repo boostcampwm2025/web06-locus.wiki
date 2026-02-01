@@ -10,8 +10,8 @@
 
 > [!NOTE]
 > **Implementation References**
-> - [#144: UI 라우팅 분리 및 지도 SDK 로딩 안정화 작업](https://github.com/boostcampwm2025/web06-locus/pull/144)
 > - [#141: SDK 초기화 이전 접근으로 발생한 ReferenceError 이슈](https://github.com/boostcampwm2025/web06-locus/issues/141)
+> - [#144: UI 라우팅 분리 및 지도 SDK 로딩 안정화 작업](https://github.com/boostcampwm2025/web06-locus/pull/144)
 
 ## 1. 풍요 속의 빈곤, SDK의 역설
 
