@@ -100,8 +100,6 @@
 <h2>공간 데이터 처리</h2>
 <ul>
   <li>[[PostGIS ‐ 공간 데이터 저장 전략]]</li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Prisma-Geometry">ORM 한계 대응 및 Geometry 처리</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/Coordinate-Radius">좌표계 차이와 반경 검색 설계</a></li>
 </ul>
 
 <h2>기록 연결 구조</h2>
