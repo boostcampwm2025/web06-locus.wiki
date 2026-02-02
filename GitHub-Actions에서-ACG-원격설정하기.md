@@ -5,7 +5,8 @@
 다만 이제 문제는 GitHub Actions Runner의 **퍼블릭 IP가 매번 바뀐다는 점에 있었습니다.** 따라서 보안을 위해 설정해 둔 NCP의 ACG에서 22번 포트를 0.0.0.0/0 으로 전체공개 설정해주었습니다. 
 
 그 결과… 저희 서비스가 자동화 공격의 피해자가 될…뻔…! 했습니다.
-<img width="1158" alt="image" src="https://github.com/user-attachments/assets/73b73ab5-0aec-45cd-808c-bb8a234a4dde" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/73b73ab5-0aec-45cd-808c-bb8a234a4dde" />
 
 ssh 기본포트가 22인 만큼 무분별한 공격의 1순위 타겟이 22포트가 된다고 합니다. 실제로 이 포트를 다른 임의 번호로 바꾸는 것만 해도 자동화 공격의 대부분을 막을 수 있다고 합니다..!
 
@@ -15,7 +16,7 @@ ssh 기본포트가 22인 만큼 무분별한 공격의 1순위 타겟이 22포�
 
 ncp 관련 22 포트 막는 방법을 찾아보면서 많은 자료를 찾을 수 있었습니다. 그 중에서 NCP가 아래와 같은 방식으로 외부 ACG 설정을 허용한다는 것을 확인했습니다.
 
-<img width="1852" alt="image" src="https://github.com/user-attachments/assets/df92cb9d-244d-4cd4-b697-767a457e6671" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/df92cb9d-244d-4cd4-b697-767a457e6671" />
 
 > **GitHub Actions 워크플로우 안에서 "현재 실행 중인 Runner의 공인 IP"를 알아낸 뒤, NCP API를 호출하여 해당 IP를 ACG에 일시적으로 추가하고, 배포가 끝나면 삭제하도록 하고자 했습니다.**
 > 
@@ -25,10 +26,11 @@ ncp 관련 22 포트 막는 방법을 찾아보면서 많은 자료를 찾을 �
 1. **NCP CLI 설치** :`actions/cache`를 사용하여 한 번 다운로드한 파일을 재사용
 2. **NCP CLI 인증 정보 설정:** Access Key와 Secret Key를 이용한 인증
     
-<img width="1234" alt="image" src="https://github.com/user-attachments/assets/41f22389-8ad5-4f65-8293-02d1787de101" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/41f22389-8ad5-4f65-8293-02d1787de101" />
 
 3. 22번 포트 일시적 허용
-<img width="1414" alt="image" src="https://github.com/user-attachments/assets/3bda9da4-7d54-4999-a227-556f2838f21f" />
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/3bda9da4-7d54-4999-a227-556f2838f21f" />
 
 - 예시 코드
 
@@ -73,9 +75,10 @@ ncloud vserver addAccessControlGroupInboundRule --regionCode KR --vpcNo ***04 --
 ### 4. ACG의 상태 불일치
 
 `Add` 단계는 성공했는데 `Remove` 단계에서 에러 발생
-<img width="1122" alt="image" src="https://github.com/user-attachments/assets/5347ac12-be48-416b-a775-c6bffc3e83a8" />
 
-<img width="2048" alt="image" src="https://github.com/user-attachments/assets/1f3222b7-c4f4-42d5-8035-b663da2dbffe" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/5347ac12-be48-416b-a775-c6bffc3e83a8" />
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/1f3222b7-c4f4-42d5-8035-b663da2dbffe" />
 
 inbound 규칙 자체는 잘 생성된 걸 확인할 수 있었다. 
 
@@ -101,4 +104,4 @@ CLI를 다운받는데, 시간이 너무 오래걸렸습니다.그래서, `actio
 
 전체 소요 시간이 4m59s임을 생각하면 **전체 CD 과정에서 약 7%가 ACG 설정에 소요**되고 있습니다. 이정도는 보안을 위해 감수할 만한 오버헤드로 판단됩니다.
 
-<img width="2048" alt="image" src="https://github.com/user-attachments/assets/8c42a49e-4b35-40e0-8c9d-24413873945d" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/8c42a49e-4b35-40e0-8c9d-24413873945d" />
