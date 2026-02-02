@@ -110,7 +110,7 @@
 <h2>인프라 설계 (NCP)</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EC%9A%B4%EC%98%81-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84">운영 인프라 아키텍처 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/GA-ACG"> GitHub Actions CI CD 보안</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/GitHub-Actions%EC%97%90%EC%84%9C-ACG-%EC%9B%90%EA%B2%A9%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0"> GitHub Actions에서 ACG 원격 설정</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/CI-CD">CI/CD 파이프라인 설계</a></li>
 </ul>
 
