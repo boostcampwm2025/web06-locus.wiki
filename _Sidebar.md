@@ -105,6 +105,8 @@
 <h2>기록 연결 구조</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/PostgreSQL-CTE">CTE 기반 기록 연결 조회 구조</a></li>
+<li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EA%B8%B0%EB%A1%9D-%EC%97%B0%EA%B2%B0-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%BA%90%EC%8B%B1-%EB%8F%84%EC%9E%85-%EB%B0%B0%EA%B2%BD-%EB%B0%8F-%EC%84%A4%EA%B3%84">기록 연결 그래프 캐싱 도입 배경 및 설계</a></li>
+
 </ul>
 
 <h2>인프라 설계 (NCP)</h2>
