@@ -11,7 +11,7 @@
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/서비스-개요">Locus 한눈에 보기</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%EB%AC%B8%EC%A0%9C%C2%B7%EC%9C%A0%EC%A0%80%C2%B7%EA%B0%80%EC%B9%98">문제·유저·가치</a></li>
   <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/기능-설계">핵심 기능 설계</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/판단-기준">설계 판단 기준</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web06-locus/wiki/%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80-(lucus-Principles)">설계 판단 기준</a></li>
 </ul>
 
 <hr />
