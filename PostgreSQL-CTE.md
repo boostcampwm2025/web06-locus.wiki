@@ -23,11 +23,11 @@
    AND c.user_id = ${userId}
   WHERE NOT (c.to_record_id = ANY(r.visited))
 ),
-component_nodes AS MATERIALIZED (
+component_nodes AS (
   SELECT DISTINCT node_id
   FROM reach
 ),
-component_edges AS MATERIALIZED (
+component_edges AS (
   SELECT DISTINCT
     LEAST(c.from_record_id, c.to_record_id)    AS a_id,
     GREATEST(c.from_record_id, c.to_record_id) AS b_id
@@ -140,7 +140,7 @@ Anchor | startRecord
 
 <p>➡ <strong>결과적으로 reach에는 연결 컴포넌트 전체 노드가 들어간다.</strong></p>
 <h2>2단계: component_nodes — 노드 집합 추출</h2>
-<pre><code class="language-sql">component_nodes AS MATERIALIZED (
+<pre><code class="language-sql">component_nodes AS (
   SELECT DISTINCT node_id
   FROM reach
 )
@@ -150,14 +150,9 @@ Anchor | startRecord
 <li>reach의 결과는 <strong>경로 기반 결과</strong>라 중복이 있을 수 있음</li>
 <li>여기서는 <strong>“연결 컴포넌트에 속한 노드 집합”</strong> 만 필요</li>
 </ul>
-<h3><strong>🔹 MATERIALIZED를 사용한 이유</strong></h3>
-<ul>
-<li>이후 CTE에서 <strong>여러 번 참조</strong></li>
-<li>재귀 결과를 <strong>고정된 중간 결과로 캐싱</strong></li>
-<li>실행 계획 예측 가능성 ↑</li>
-</ul>
+
 <h2>3단계: component_edges — 내부 엣지 추출</h2>
-<pre><code class="language-sql">component_edges AS MATERIALIZED (
+<pre><code class="language-sql">component_edges AS (
   SELECT DISTINCT
     LEAST(c.from_record_id, c.to_record_id)    AS a_id,
     GREATEST(c.from_record_id, c.to_record_id) AS b_id
